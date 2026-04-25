@@ -1,0 +1,38 @@
+{
+    "intents": [
+        {
+            "tag": "greeting",
+            "patterns": [
+                "Hi",
+                "Hello",
+                "Hey"
+            ],
+            "responses": [
+                "Hello!",
+                "Hi there!",
+                "Hey!"
+            ]
+        },
+        {
+            "tag": "ml_project",
+            "patterns": [
+                "Suggest ML project",
+                "Give project idea"
+            ],
+            "responses": [
+                "You can build a churn prediction system"
+            ]
+        },
+        {
+            "tag": "goodbye",
+            "patterns": [
+                "Bye",
+                "See you"
+            ],
+            "responses": [
+                "Goodbye!",
+                "See you later!"
+            ]
+        }
+    ]
+}
